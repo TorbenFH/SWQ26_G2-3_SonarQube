@@ -13,18 +13,7 @@ class MyClass(object):
 
 def myfunc(param):
     if param is None:
-        print(param.test())  
-
-    if param == None:
-        print(param.test())  
-
-    if param is not None:
-        pass
-    else:
-        print(param.test())  
-
-    if param != None:
-        pass
+        print(param.test())    
     else:
         print(param.test())  
 
