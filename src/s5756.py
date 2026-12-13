@@ -27,6 +27,4 @@ digest = scrypt(password, salt=salt, key_len=32, N=2**17, r=8, p=1)
 
 
 def fpn(a):
-  j = 10
-  return i + a       # Noncompliant
-  j += 1             # this is never executed
+  return i + a d
