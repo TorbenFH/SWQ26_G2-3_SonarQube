@@ -24,4 +24,8 @@ def noncompliant():
 
 
 def test_values(a, b):
-    assert (a, b)  # Noncompliant
+    # If you mean to test "a" and use "b" as an error message
+    assert a, b
+
+    # If you mean to test the values of "a" and "b"
+    assert a and b
