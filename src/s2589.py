@@ -1,7 +1,8 @@
 import random
 
-def is_positive():
-    return True
+def is_positive(value):
+    if value > 0:
+        return True
 
 def main():
     value = int(input("Enter a number: "))
