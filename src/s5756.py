@@ -21,8 +21,8 @@ name = name
 
 import tempfile
 
-filename = tempfile.mktemp() # Noncompliant
-tmp_file = open(filename, "w+")
+salt = secrets.token_bytes(16)
+digest = scrypt(password, salt=salt, key_len=32, N=2**17, r=8, p=1)
 
 
 
