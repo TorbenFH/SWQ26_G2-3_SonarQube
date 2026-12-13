@@ -19,21 +19,16 @@ if __name__ == "__main__":
 
 def fun(a):
   i = 10
-  return i + a       # Noncompliant
-  i += 1             # this is never executed
-
+  return i + a     
 
 def fun(b):
   i = 10
-  return i + b       # Noncompliant
-  i += 1             # this is never executed
+  return i + b  
 
 def fun(c):
   i = 10
-  return i + c       # Noncompliant
-  i += 1             # this is never executed
+  return i + c   
 
 def fun(d):
   i = 10
-  return i + d      # Noncompliant
-  i += 1             # this is never executed
+  return i + d      
