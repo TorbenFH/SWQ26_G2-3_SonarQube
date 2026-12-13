@@ -2,14 +2,6 @@ class MyClass(object):
     def __init__(self):
         self.message = 'Hello'
        
-
-
-
-if  a != 2:        
-    b != i < 10    
-
-
-
 from typing import List
 
 def foo(elements: List[str]):
