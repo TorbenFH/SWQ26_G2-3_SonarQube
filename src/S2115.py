@@ -1,7 +1,7 @@
 from mysql.connector import connection
 import os
 password = os.getenv('DB_PASSWORD')
-connection.MySQLConnection(host='localhost', user='sonarsource', password)  # Noncompliant
+connection.MySQLConnection(host='localhost', user='sonarsource', password)  
 
 
 class MyClass(object):
@@ -12,10 +12,7 @@ class MyClass(object):
 
 
 def myfunc(param):
-    if param is None:
-        print(param.test())    
-    else:
-        print(param.test())  
+    print(param.test())  
 
 
 #adding something for commit
