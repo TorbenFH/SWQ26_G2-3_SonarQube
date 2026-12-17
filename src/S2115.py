@@ -1,18 +1,25 @@
-from mysql.connector import connection
 import os
-password = os.getenv('DB_PASSWORD')
-connection.MySQLConnection(host='localhost', user='sonarsource', password)  
+from mysql.connector import connection
+
+
+# TNKR: Ohne Passwort keine Verbindung aufbauen.
+def connect_db():
+    password = os.getenv('DB_PASSWORD')
+    if not password:
+        raise ValueError("DB_PASSWORD fehlt")
+    return connection.MySQLConnection(host='localhost', user='sonarsource', password=password)
 
 
 class MyClass(object):
     def __init__(self):
         self.message = 'Hello'
-    
-
 
 
 def myfunc(param):
-    print(param.test())  
+    if param is not None:
+        print(param.test())
 
 
-#adding something for commit
+if __name__ == "__main__":
+    db = connect_db()
+    db.close()
