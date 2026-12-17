@@ -1,32 +1,31 @@
+# Tests ergänzt von TNKR
 import unittest
-import sys
-import os
 
-# Add the parent directory to the path so we can import the modules
-sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
+from src.S2734 import foo, bar
+from src.s1940 import fun
+from src.s2589 import is_positive
+from src.s5756 import Calculator, fpn
 
-# To properly test your actual code, you should import the modules from your src/ directory
-# For example, if you have a file src/calculator.py, you would do:
-# from src.calculator import add, subtract
 
 class TestExample(unittest.TestCase):
-    # This is just a placeholder test
-    # You should replace it with actual tests for your code in src/
-    def test_example(self):
-        # For example, if testing a calculator module:
-        # result = add(2, 3)
-        # self.assertEqual(result, 5)
-        self.assertEqual(1 + 1, 2)
-    
-    # You should add specific tests for each function/class in your src/ directory
-    # For example:
-    # def test_add(self):
-    #     self.assertEqual(add(2, 3), 5)
-    #     self.assertEqual(add(-1, 1), 0)
-    #
-    # def test_subtract(self):
-    #     self.assertEqual(subtract(5, 3), 2)
-    #     self.assertEqual(subtract(1, 5), -4)
+    def test_first_number(self):
+        for search in (foo, bar):
+            self.assertEqual(search(["abc", "12", "3"]), "12")
+            with self.assertRaises(ValueError):
+                search(["abc"])
+
+    def test_is_positive(self):
+        self.assertIs(is_positive(1), True)
+        self.assertIs(is_positive(0), False)
+        self.assertIs(is_positive(-1), False)
+
+    def test_calculator(self):
+        self.assertEqual(Calculator().add(5, 10), 15)
+
+    def test_add_ten(self):
+        self.assertEqual(fun(3), 13)
+        self.assertEqual(fpn(3), 13)
+
 
 if __name__ == '__main__':
     unittest.main()

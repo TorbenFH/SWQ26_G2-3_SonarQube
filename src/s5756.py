@@ -5,26 +5,13 @@ class Calculator:
     def add(self, x, y):
         return x + y
 
-calculator = Calculator()
-result = calculator.add(5, 10)
-print("Result:", result)
 
-# Bug: Calling a non-callable value
-calculator = 42
-result = calculator.add(5, 10)
-print("Result:", result)
-
-#adding comment to trigger commit
-
-
-
-
-import tempfile
-
-salt = secrets.token_bytes(16)
-digest = scrypt(password, salt=salt, key_len=32, N=2**17, r=8, p=1)
-
-
-
+# TNKR: Wie in der ursprünglichen Rechnung 10 addieren.
 def fpn(a):
-  return i + a d
+    return 10 + a
+
+
+if __name__ == "__main__":
+    calculator = Calculator()
+    result = calculator.add(5, 10)
+    print("Result:", result)

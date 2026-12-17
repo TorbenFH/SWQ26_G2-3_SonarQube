@@ -17,18 +17,7 @@ def main():
 if __name__ == "__main__":
     main()
 
-def fun(a):
-  i = 10
-  return i + a     
 
-def fun(b):
-  i = 10
-  return i + b  
-
-def fun(c):
-  i = 10
-  return i + c   
-
+# TNKR: Die vier Funktionen haben alle dasselbe berechnet.
 def fun(d):
-  i = 10
-  return i + d      
+    return 10 + d

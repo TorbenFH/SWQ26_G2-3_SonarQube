@@ -17,15 +17,12 @@ def main():
 if __name__ == "__main__":
     main()
 
+
+# TNKR: Letztes Element der Liste zurückgeben.
 def noncompliant():
     ls = [1, 2, 3]
-    foo(ls[3])  # Noncompliant
-
+    return ls[-1]
 
 
 def test_values(a, b):
-    # If you mean to test "a" and use "b" as an error message
-    assert a, b
-
-    # If you mean to test the values of "a" and "b"
     assert a and b

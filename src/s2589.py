@@ -1,18 +1,15 @@
-import random
-
+# TNKR: Bei 0 und negativen Zahlen False zurückgeben.
 def is_positive(value):
-    if value > 0:
-        return True
+    return value > 0
+
 
 def main():
     value = int(input("Enter a number: "))
 
-    # Gratuitous Boolean expression
-    if is_positive(value) == True:
+    if is_positive(value):
         print("The number is positive.")
     else:
         print("The number is not positive.")
 
 if __name__ == "__main__":
     main()
-
